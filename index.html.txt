@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+</head>
+<body>
+
+    <h1>About Me</h1>
+
+    <p>Hello! My name is <b>Magilesh R U</b>.</p>
+
+    <p>
+        I am a pre-final year B.E student studying
+        <b>Electronics and Instrumentation Engineering</b>.
+    </p>
+
+    <p>
+        I am learning <b>Cloud Computing</b>, <b>DevOps</b>, and <b>Java</b>
+        to prepare for campus placements.
+    </p>
+
+    <p>
+        My goal is to work as a <b>Cloud Engineer</b> or
+        <b>Support Engineer</b> in a good product-based company.
+    </p>
+
+    <p>
+        I like learning new technologies and improving my skills every day.
+    </p>
+
+    <hr>
+
+    <p>Thank you for visiting my page 😊</p>
+
+</body>
+</html>
